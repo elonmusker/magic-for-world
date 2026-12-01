@@ -1,86 +1,86 @@
 {
   "source_url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt",
-  "decoded_links": 1751,
-  "parseable_nodes": 1751,
-  "unique_endpoints": 560,
-  "tcp_alive": 360,
+  "decoded_links": 1815,
+  "parseable_nodes": 1815,
+  "unique_endpoints": 685,
+  "tcp_alive": 566,
   "selected": 80,
   "protocols": {
-    "trojan": 28,
-    "vless": 39,
-    "vmess": 6,
-    "ss": 7
+    "vless": 53,
+    "vmess": 12,
+    "ss": 14,
+    "trojan": 1
   },
   "top10": [
     {
-      "ms": 1.4,
-      "protocol": "trojan",
-      "host": "104.25.0.1",
-      "port": 443,
-      "name": "trojan-1944218170"
-    },
-    {
-      "ms": 1.4,
-      "protocol": "trojan",
-      "host": "172.66.40.99",
-      "port": 443,
-      "name": "trojan-1827188005"
-    },
-    {
-      "ms": 1.5,
+      "ms": 5.7,
       "protocol": "vless",
-      "host": "104.21.0.87",
+      "host": "104.21.82.22",
       "port": 443,
-      "name": "vless-1827152152"
+      "name": "vless-2077027216"
     },
     {
-      "ms": 1.5,
-      "protocol": "trojan",
-      "host": "172.64.231.133",
-      "port": 443,
-      "name": "trojan-1939845059"
-    },
-    {
-      "ms": 1.5,
-      "protocol": "trojan",
-      "host": "45.130.125.75",
-      "port": 443,
-      "name": "trojan-1853348743"
-    },
-    {
-      "ms": 1.6,
+      "ms": 5.8,
       "protocol": "vless",
-      "host": "104.16.10.104",
+      "host": "172.66.194.182",
       "port": 443,
-      "name": "vless-1854335913"
+      "name": "vless-2077027246"
     },
     {
-      "ms": 1.6,
+      "ms": 5.8,
+      "protocol": "vless",
+      "host": "104.18.45.155",
+      "port": 443,
+      "name": "vless-2077027256"
+    },
+    {
+      "ms": 5.8,
+      "protocol": "vless",
+      "host": "172.66.140.42",
+      "port": 443,
+      "name": "vless-2077027213"
+    },
+    {
+      "ms": 5.8,
+      "protocol": "vless",
+      "host": "172.64.229.17",
+      "port": 443,
+      "name": "vless-2077027195"
+    },
+    {
+      "ms": 5.8,
+      "protocol": "vless",
+      "host": "104.18.47.18",
+      "port": 443,
+      "name": "vless-2077027182"
+    },
+    {
+      "ms": 5.9,
       "protocol": "vmess",
-      "host": "162.159.130.234",
-      "port": 2083,
-      "name": "vmess-1947375789"
-    },
-    {
-      "ms": 1.6,
-      "protocol": "trojan",
-      "host": "104.27.0.1",
+      "host": "172.67.190.164",
       "port": 443,
-      "name": "trojan-1944218172"
+      "name": "vmess-1952779552"
     },
     {
-      "ms": 1.6,
+      "ms": 5.9,
       "protocol": "vless",
-      "host": "104.19.33.25",
+      "host": "172.66.137.32",
       "port": 443,
-      "name": "vless-1863468525"
+      "name": "vless-2077027146"
     },
     {
-      "ms": 1.7,
-      "protocol": "trojan",
-      "host": "172.67.203.46",
+      "ms": 5.9,
+      "protocol": "vless",
+      "host": "104.18.37.74",
       "port": 443,
-      "name": "trojan-1923819684"
+      "name": "vless-2077027252"
+    },
+    {
+      "ms": 5.9,
+      "protocol": "vless",
+      "host": "172.66.210.87",
+      "port": 443,
+      "name": "vless-2077027245"
     }
   ]
 }
