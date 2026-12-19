@@ -1,85 +1,85 @@
 {
   "source_url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt",
-  "decoded_links": 1993,
-  "parseable_nodes": 1993,
-  "unique_endpoints": 798,
-  "tcp_alive": 770,
+  "decoded_links": 1997,
+  "parseable_nodes": 1997,
+  "unique_endpoints": 731,
+  "tcp_alive": 720,
   "selected": 80,
   "protocols": {
-    "ss": 44,
-    "vless": 32,
-    "vmess": 4
+    "ss": 49,
+    "vless": 26,
+    "vmess": 5
   },
   "top10": [
     {
-      "ms": 1.7,
+      "ms": 1.6,
       "protocol": "ss",
-      "host": "172.111.38.151",
+      "host": "67.220.95.38",
       "port": 19999,
-      "name": "shadowsocks-2179486698"
+      "name": "shadowsocks-2175252799"
+    },
+    {
+      "ms": 1.6,
+      "protocol": "ss",
+      "host": "172.111.38.72",
+      "port": 19999,
+      "name": "shadowsocks-1959020487"
+    },
+    {
+      "ms": 1.8,
+      "protocol": "vless",
+      "host": "104.16.148.244",
+      "port": 8080,
+      "name": "vless-2183850238"
+    },
+    {
+      "ms": 1.8,
+      "protocol": "vless",
+      "host": "185.230.230.16",
+      "port": 52014,
+      "name": "vless-2176678192"
     },
     {
       "ms": 1.8,
       "protocol": "ss",
-      "host": "23.154.136.45",
+      "host": "38.107.226.173",
       "port": 19999,
-      "name": "shadowsocks-2175252811"
+      "name": "shadowsocks-2178649144"
     },
     {
-      "ms": 1.8,
-      "protocol": "vless",
-      "host": "104.18.20.69",
-      "port": 8080,
-      "name": "vless-2172048703"
+      "ms": 1.9,
+      "protocol": "ss",
+      "host": "172.111.38.129",
+      "port": 19999,
+      "name": "shadowsocks-2181824999"
     },
     {
       "ms": 1.9,
       "protocol": "vless",
-      "host": "172.111.38.48",
-      "port": 52014,
-      "name": "vless-2183557992"
+      "host": "104.24.196.20",
+      "port": 8080,
+      "name": "vless-2172048693"
     },
     {
       "ms": 1.9,
-      "protocol": "vless",
-      "host": "104.26.12.54",
-      "port": 8080,
-      "name": "vless-2172049342"
+      "protocol": "ss",
+      "host": "38.107.226.107",
+      "port": 19999,
+      "name": "shadowsocks-2175260332"
+    },
+    {
+      "ms": 1.9,
+      "protocol": "ss",
+      "host": "172.111.38.69",
+      "port": 19999,
+      "name": "shadowsocks-2174437906"
     },
     {
       "ms": 2.0,
       "protocol": "ss",
-      "host": "142.202.49.103",
+      "host": "38.107.226.111",
       "port": 19999,
-      "name": "shadowsocks-2178648869"
-    },
-    {
-      "ms": 2.0,
-      "protocol": "vless",
-      "host": "142.202.49.105",
-      "port": 52014,
-      "name": "vless-2180531860"
-    },
-    {
-      "ms": 2.0,
-      "protocol": "ss",
-      "host": "172.111.38.61",
-      "port": 19999,
-      "name": "shadowsocks-2179486741"
-    },
-    {
-      "ms": 2.1,
-      "protocol": "ss",
-      "host": "67.220.95.43",
-      "port": 19999,
-      "name": "shadowsocks-2179486746"
-    },
-    {
-      "ms": 2.1,
-      "protocol": "vless",
-      "host": "23.154.136.150",
-      "port": 52014,
-      "name": "vless-2177807132"
+      "name": "shadowsocks-2178649287"
     }
   ]
 }
